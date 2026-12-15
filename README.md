@@ -34,7 +34,7 @@ Private / in-progress projects I’ve built (code not public — descriptions on
 
 - **SocialHub** — Self-hosted social media management platform for content creation, scheduling, publishing, and analytics, with a vision to evolve into a scalable SaaS business. *(Shell / automation)*
 - **EduManagement SaaS** — Modular multi-tenant SaaS platform for educational institution management, starting with School ERP, with future expansion to colleges, coaching centers, and hostel management. *(Python)*
-- **Aether** — Autonomous Personal AI Executive & Wealth Assistant for Desktop & Mobile. *(JavaScript)*
+- [**Aether**](https://github.com/PawanDixit23/aether) — Autonomous Personal AI Executive & Wealth Assistant for Desktop & Mobile. *(JavaScript, Private)*
 - **DailyStack** — Task management app ecosystem: core app, website, web app, and an internal admin panel for users, tasks, and analytics. *(TypeScript)*
 - **Vivah** — Modern matchmaking & matrimonial app for 18+, with a public marketing website. *(TypeScript / HTML)*
 - **MysteryVerse** — Infinite AI detective & interactive mystery investigation game. *(TypeScript)*
